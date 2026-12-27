@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psyche Map</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/looks.css">
+<script src="/look.js"></script>
+<script src="/vendor/d3.js"></script>
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <h1>Psyche Map</h1>
+  <div class="modes" role="group" aria-label="View">
+    <button data-mode="map" aria-pressed="true">Map</button>
+    <button data-mode="depth" aria-pressed="false">Depth</button>
+  </div>
+  <div class="find">
+    <input id="search" type="search" autocomplete="off" spellcheck="false">
+    <ul id="results" hidden></ul>
+  </div>
+  <button id="open-bearings" class="plain" type="button">Bearings</button>
+  <button id="open-add" class="plain" type="button" hidden>Add</button>
+  <div class="layout">
+    <label class="history">Layout <select id="history"></select></label>
+    <button id="reset" type="button" aria-expanded="false" aria-controls="reset-ask">Reset</button>
+    <span id="reset-ask" hidden><span id="reset-what"></span> <button id="reset-yes" type="button">Reset</button> <button id="reset-no" type="button">Cancel</button></span>
+  </div>
+  <div id="looks" class="looks" role="group" aria-label="Look"></div>
+</header>
+
+<main id="stage">
+  <canvas id="backdrop" aria-hidden="true"></canvas>
+  <svg id="map" role="img" aria-label="Map of the atlas with the Self at the center"></svg>
+  <div id="tip" hidden></div>
+  <p id="dragnote" hidden></p>
+  <p id="empty" hidden><span class="for-map">Your dreams will gather around these.</span> <span class="for-depth">The figures in your dreams will find a place on these rings.</span> Press Add to write down the first one.</p>
+</main>
+
+<aside id="panel" hidden>
+  <button class="close" id="close" type="button" aria-label="Close">×</button>
+  <section id="p-note">
+    <p class="kind" id="p-kind"></p>
+    <h2 id="p-name"></h2>
+    <p class="facts" id="p-facts"></p>
+    <div class="actions">
+      <a id="p-open" href="#">Open in Obsidian</a>
+      <span id="p-path"></span>
+      <button id="p-page" type="button" hidden>Give this a page</button>
+      <button id="p-reset" type="button" hidden>Let it settle again</button>
+    </div>
+    <div id="p-links" class="links"></div>
+    <article id="p-text"></article>
+  </section>
+  <section id="p-bearings" hidden></section>
+  <section id="p-add" hidden></section>
+</aside>
+
+<footer class="time">
+  <span id="t-label"></span>
+  <input id="t-range" type="range" min="0" max="1000" value="1000" aria-label="Show what had appeared by this date">
+  <div id="t-years" class="years"></div>
+</footer>
+
+<div class="legend depth-legend">
+  <p><svg width="22" height="22"><circle cx="11" cy="11" r="5" class="lg-figure"/><circle cx="11" cy="11" r="8.5" class="lg-mine"/></svg>Placed by you</p>
+  <label><svg width="22" height="22"><circle cx="11" cy="11" r="5" class="lg-candidate"/></svg><span>Candidate, no page yet</span><input type="checkbox" data-show="candidate" checked></label>
+</div>
+
+<div class="legend map-legend">
+  <p><svg width="22" height="22"><circle cx="11" cy="11" r="9" class="lg-hub"/></svg><span data-word="archetype"></span></p>
+  <p><svg width="22" height="22"><circle cx="11" cy="11" r="6" class="lg-pattern"/></svg><span data-word="pattern"></span></p>
+  <p><svg width="22" height="22"><circle cx="11" cy="11" r="5" class="lg-figure"/></svg>Figure</p>
+  <label><svg width="22" height="22"><circle cx="11" cy="11" r="5" class="lg-candidate"/></svg><span>Candidate, no page yet</span><input type="checkbox" data-show="candidate" checked></label>
+  <label><svg width="22" height="22"><path d="M11 4l6 3.5v7L11 18l-6-3.5v-7z" class="lg-field"/></svg><span data-word="field"></span><input type="checkbox" data-show="field" checked></label>
+  <label><svg width="22" height="22"><circle cx="11" cy="11" r="2.6" class="lg-dream"/><circle cx="11" cy="11" r="5" class="lg-lucid"/></svg><span>Dream (ringed: lucid)</span><input type="checkbox" data-show="dream" checked></label>
+  <label><svg width="22" height="22"><path d="M11 6l5 5-5 5-5-5z" class="lg-session"/></svg><span>Active imagination</span><input type="checkbox" data-show="session" checked></label>
+  <label><svg width="22" height="22"><path d="M3 15a10 10 0 0 1 16 0" class="lg-loose"/><circle cx="11" cy="11" r="2.6" class="lg-dream"/></svg><span>Dreams tied to nothing yet</span><input type="checkbox" data-show="loose" checked></label>
+</div>
+
+<div class="hints">
+  <p class="for-map">Bigger means more dreams behind it. Drag anything closer to the Self or further out; the date is saved with it.</p>
+  <p class="for-depth">Drag a figure to the ring where it feels now. The date is saved with it, so you can see it move over time. A ring is where an image comes from, and no ring is better than another.</p>
+  <p id="says"></p>
+</div>
+</body>
+</html>

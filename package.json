@@ -1,0 +1,28 @@
+{
+  "name": "psyche-map",
+  "version": "1.0.0",
+  "description": "A map of your dreams and active imagination, drawn around the Self. Runs on your own computer.",
+  "author": "Claudia Vaduvescu",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "demo": "node scripts/demo.mjs",
+    "new": "node scripts/new.mjs",
+    "scan": "node scripts/scan.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "app": "bash mac/build.sh"
+  },
+  "dependencies": {
+    "@fontsource/eb-garamond": "^5.3.0",
+    "@fontsource/jost": "^6.0.0",
+    "@fontsource/overpass": "^6.0.0",
+    "d3": "^7.9.2",
+    "dompurify": "^3.5.0",
+    "js-yaml": "^5.5.0",
+    "marked": "^14.1.4"
+  }
+}

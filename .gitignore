@@ -1,0 +1,8 @@
+node_modules/
+psyche-map.config.json
+demo/
+Psyche Atlas/
+mac/Psyche Map.app/
+.DS_Store
+CLAUDE.md
+memory.md

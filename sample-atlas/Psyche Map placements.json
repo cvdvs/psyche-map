@@ -1,0 +1,137 @@
+{
+ "current": {
+  "depth|figure:The Woman in the Grey Coat": {
+   "x": -0.617,
+   "y": -0.065,
+   "on": "2026-11-15"
+  },
+  "depth|figure:The Choirmaster": {
+   "x": -1.334,
+   "y": 0.486,
+   "on": "2026-07-05"
+  },
+  "depth|figure:The Ferryman": {
+   "x": 0.252,
+   "y": -0.566,
+   "on": "2026-05-31"
+  },
+  "depth|figure:The Understudy": {
+   "x": -1.353,
+   "y": 1.218,
+   "on": "2026-07-05"
+  }
+ },
+ "history": [
+  {
+   "date": "2025-10-19",
+   "positions": {
+    "depth|figure:The Woman in the Grey Coat": {
+     "x": -1.276,
+     "y": -0.622,
+     "on": "2025-10-19"
+    },
+    "depth|figure:The Choirmaster": {
+     "x": -1.663,
+     "y": 0.74,
+     "on": "2025-10-19"
+    }
+   }
+  },
+  {
+   "date": "2026-01-25",
+   "positions": {
+    "depth|figure:The Woman in the Grey Coat": {
+     "x": -1.276,
+     "y": -0.622,
+     "on": "2025-10-19"
+    },
+    "depth|figure:The Choirmaster": {
+     "x": -1.663,
+     "y": 0.74,
+     "on": "2025-10-19"
+    },
+    "depth|figure:The Ferryman": {
+     "x": 0.298,
+     "y": -0.975,
+     "on": "2026-01-25"
+    }
+   }
+  },
+  {
+   "date": "2026-05-31",
+   "positions": {
+    "depth|figure:The Woman in the Grey Coat": {
+     "x": -0.98,
+     "y": -0.281,
+     "on": "2026-05-31"
+    },
+    "depth|figure:The Choirmaster": {
+     "x": -1.663,
+     "y": 0.74,
+     "on": "2025-10-19"
+    },
+    "depth|figure:The Ferryman": {
+     "x": 0.252,
+     "y": -0.566,
+     "on": "2026-05-31"
+    },
+    "depth|figure:The Understudy": {
+     "x": -1.119,
+     "y": 0.874,
+     "on": "2026-05-31"
+    }
+   }
+  },
+  {
+   "date": "2026-07-05",
+   "positions": {
+    "depth|figure:The Woman in the Grey Coat": {
+     "x": -0.98,
+     "y": -0.281,
+     "on": "2026-05-31"
+    },
+    "depth|figure:The Choirmaster": {
+     "x": -1.334,
+     "y": 0.486,
+     "on": "2026-07-05"
+    },
+    "depth|figure:The Ferryman": {
+     "x": 0.252,
+     "y": -0.566,
+     "on": "2026-05-31"
+    },
+    "depth|figure:The Understudy": {
+     "x": -1.353,
+     "y": 1.218,
+     "on": "2026-07-05"
+    }
+   }
+  },
+  {
+   "date": "2026-11-15",
+   "positions": {
+    "depth|figure:The Woman in the Grey Coat": {
+     "x": -0.617,
+     "y": -0.065,
+     "on": "2026-11-15"
+    },
+    "depth|figure:The Choirmaster": {
+     "x": -1.334,
+     "y": 0.486,
+     "on": "2026-07-05"
+    },
+    "depth|figure:The Ferryman": {
+     "x": 0.252,
+     "y": -0.566,
+     "on": "2026-05-31"
+    },
+    "depth|figure:The Understudy": {
+     "x": -1.353,
+     "y": 1.218,
+     "on": "2026-07-05"
+    }
+   }
+  }
+ ],
+ "note": "Written by Psyche Map. Positions are measured from the Self at 0,0. Keys starting depth| are placements in the Depth view, where ring 5 is the center. Distance means how central something felt on that date; it is not a rank."
+}

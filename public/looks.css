@@ -1,0 +1,99 @@
+/* The other looks. Each one is a palette, sometimes a typeface, and a few lines of its own. What
+   they draw behind the map is in looks.js. One typeface to a look. */
+@font-face { font-family: 'Overpass'; font-weight: 400 500; src: url(/vendor/overpass-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Overpass'; font-weight: 400 500; src: url(/vendor/overpass-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+0218-021B; }
+@font-face { font-family: 'Overpass'; font-weight: 600; src: url(/vendor/overpass-latin-600-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Overpass'; font-weight: 600; src: url(/vendor/overpass-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+0218-021B; }
+@font-face { font-family: 'Jost'; font-weight: 400; src: url(/vendor/jost-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Jost'; font-weight: 400; src: url(/vendor/jost-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+0218-021B; }
+@font-face { font-family: 'Jost'; font-weight: 500; src: url(/vendor/jost-latin-500-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Jost'; font-weight: 500; src: url(/vendor/jost-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+0218-021B; }
+@font-face { font-family: 'Jost'; font-weight: 600; src: url(/vendor/jost-latin-600-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Jost'; font-weight: 600; src: url(/vendor/jost-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+0218-021B; }
+
+/* Aura: vellum, brown ink, hand tints. */
+[data-look="aura"] {
+  --ground: #f5e8d2; --ink: #38261a; --soft: #6f573f; --faint: #b79f80;
+  --halo: rgb(253 247 236 / 0.62);
+  --line: #dcc8a8; --panel: #faf1e1; --hover: #f1e2c8; --pressed: #ead7b8; --pressed-ink: #38261a;
+  --disc: #fdf7ec; --mark: #6b4a30; --none: #6b4a30; --field: #fdf7ec; --self: #38261a;
+  --ring: transparent; --band: transparent; --spoke: #fffaf0; --ring-label: #4d3725;
+  --c1: #a8640a; --c2: #2c4f91; --c3: #6d2f63; --c4: #b42a62; --c5: #56611b; --c6: #2f7036; --c7: #b1421d; --c8: #5a479f;
+  --chalk: #fffaf0; --shade: #6b4a30;
+  --d1: #b3d2db; --d1-in: #a3c6d3; --d1-edge: #fdf6e8;
+  --d2: #a9bdb8; --d2-in: #97aeab; --d2-edge: #f1f3ec;
+  --d3: #cfd48b; --d3-in: #bccb82; --d3-edge: #f6ec8e;
+  --d4: #f6cb84; --d4-in: #f4b987; --d4-edge: #fceaa6;
+  --d5: #f2b9b9; --d5-in: #fbe3d3; --d5-edge: #fdeee6;
+}
+
+/* Weather: a chart in black, cream and family colors on blue. */
+[data-look="weather"] {
+  --ground: #45a3bd; --ink: #0b1a20; --soft: #0f333f; --faint: #2a7f97;
+  --line: #2b859e; --panel: #57afc7; --hover: #6cbbd0; --pressed: #ece4d4; --pressed-ink: #0b1a20;
+  --disc: #ece4d4; --mark: #0b1a20; --none: #ece4d4; --field: #0b1a20; --self: #0b1a20;
+  --ring: rgb(11 26 32 / 0.42); --spoke: rgb(11 26 32 / 0.42); --ring-label: #0b1a20;
+  --c1: #a35c00; --c2: #1f3f94; --c3: #6a1f5c; --c4: #b0194f; --c5: #55590a; --c6: #14663a; --c7: #b83210; --c8: #56379c;
+  --type: 'Overpass', 'Helvetica Neue', sans-serif; --band: transparent;
+}
+
+/* Chalk: dark cloth, chalk and red thread. */
+[data-look="chalk"] {
+  color-scheme: dark;
+  --ground: #141b1e; --ink: #ece8de; --soft: #a9aca6; --faint: #5d6766;
+  --line: #344044; --panel: #1a2326; --hover: #243034; --pressed: #2f3c40; --pressed-ink: #ece8de;
+  --disc: #141b1e; --mark: #cfccc2; --none: #8d9490; --field: #7f9a92; --self: #7fd0c6;
+  --halo: rgb(20 27 30 / 0.6);
+  --ring: #263135; --spoke: #2b373b; --band: #8fa6a4; --ring-label: #b4bcb8;
+  --c1: #e6b85c; --c2: #86aeea; --c3: #cc92c8; --c4: #f294b4; --c5: #c0c877; --c6: #90cf87; --c7: #f09a6d; --c8: #ab9df0;
+  --thread: #b5394a; --chalk: #f1ede3; --chalk-cool: #9fc0cc;
+}
+
+/* Ripples: one black ink on yellow. Red is only for what you've picked. */
+[data-look="ripples"] {
+  --ground: #e4d23c; --ink: #16130a; --soft: #433c12; --faint: #a3942a;
+  --line: #a3942a; --panel: #ecdc55; --hover: #dcc92f; --pressed: #16130a; --pressed-ink: #e4d23c;
+  --disc: #d3c234; --mark: #16130a; --none: #16130a; --field: #16130a; --self: #16130a;
+  --picked: #c3291c;
+  --ring: rgb(22 19 10 / 0.3); --spoke: rgb(22 19 10 / 0.35); --band: transparent; --ring-label: #16130a;
+  --c1: #16130a; --c2: #16130a; --c3: #16130a; --c4: #16130a; --c5: #16130a; --c6: #16130a; --c7: #16130a; --c8: #16130a;
+  --type: 'Jost', 'Futura', sans-serif;
+}
+
+/* Aura: brown ink over the tints, and the thin line that frames the plate. */
+[data-look="aura"] .ring.rim { stroke: var(--mark); stroke-opacity: 0.55; stroke-dasharray: none; }
+[data-look="aura"] .edge { stroke-opacity: 0.45; }
+[data-look="aura"] .edge.parent { stroke-width: 1.7; stroke-opacity: 0.9; }
+[data-look="aura"] .edge.to-self { stroke: var(--mark); stroke-width: 1; stroke-opacity: 0.55; }
+[data-look="aura"] .edge.near { stroke-opacity: 1; }
+[data-look="aura"] .edge.far { stroke-opacity: 0.08; }
+[data-look="aura"] .field path, [data-look="aura"] .lg-field { stroke: var(--mark); stroke-width: 1.2; }
+[data-look="aura"] .label.small, [data-look="aura"] .field-label { fill: #58422e; }
+
+/* Weather: cream discs with the family's color inside, the way stations sit on a chart. */
+[data-look="weather"] .figure circle, [data-look="weather"] .dream circle, [data-look="weather"] .session path { fill: var(--disc); }
+[data-look="weather"] .figure circle.pip { display: block; fill: var(--c); }
+[data-look="weather"] .dream circle:first-child, [data-look="weather"] .session path { stroke: var(--c); stroke-width: 1.7; }
+[data-look="weather"] .dream circle.ringed { fill: none; }
+[data-look="weather"] .pattern circle { stroke-width: 2.6; }
+[data-look="weather"] .edge { stroke: var(--disc); stroke-opacity: 0.55; }
+[data-look="weather"] .edge.parent { stroke-width: 1.8; stroke-opacity: 0.95; }
+[data-look="weather"] .edge.to-self { stroke-opacity: 0.7; stroke-width: 1.2; }
+[data-look="weather"] .edge.far { stroke-opacity: 0.08; }
+[data-look="weather"] .ring.rim { stroke-dasharray: none; stroke: var(--ink); stroke-width: 1.4; }
+[data-look="weather"] .label { font-weight: 600; }
+
+[data-look="chalk"] body { background-image: repeating-linear-gradient(0deg, rgb(255 255 255 / 0.012) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgb(0 0 0 / 0.1) 0 1px, transparent 1px 3px); }
+
+/* Chalk: white lines to the Self, red thread for everything else. */
+[data-look="chalk"] .edge { stroke: var(--thread); stroke-opacity: 0.42; }
+[data-look="chalk"] .edge.parent { stroke-opacity: 0.95; }
+[data-look="chalk"] .edge.to-self { stroke: var(--chalk); stroke-opacity: 0.8; stroke-width: 0.9; stroke-dasharray: none; }
+[data-look="chalk"] .self text { fill: var(--ink); }
+[data-look="chalk"] .edge.near { stroke-opacity: 1; }
+[data-look="chalk"] .edge.far { stroke-opacity: 0.08; }
+
+/* Ripples: names need a wide clear edge to stay readable over the rings. */
+[data-look="ripples"] .label { font-weight: 500; stroke-width: 0.5em; }
+[data-look="ripples"] .picked > circle, [data-look="ripples"] .picked > path { stroke: var(--picked) !important; }
+[data-look="ripples"] .edge.near { stroke: var(--picked); stroke-width: 1.6; }
