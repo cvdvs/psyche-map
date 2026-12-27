@@ -143,4 +143,6 @@ It needs Xcode's command line tools (`xcode-select --install`). Run `npm run new
 
 [MIT](LICENSE). The typefaces are [EB Garamond](https://github.com/octaviopardo/EBGaramond12), [Overpass](https://github.com/RedHatOfficial/Overpass) and [Jost](https://github.com/indestructible-type/Jost), all under the SIL Open Font License, and the map is drawn with [D3](https://d3js.org).
 
+This is shared as is. I can't promise fixes, new features or replies to issues. You're welcome to fork it and make it your own.
+
 Built by [Claudia Vaduvescu](https://github.com/cvdvs) with Claude Code.
